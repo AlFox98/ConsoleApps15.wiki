@@ -64,30 +64,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 18 |  |
-| 03 | Normal weight min | height = 1.625, weight = 50 | BMI = 18 | 18 |  |
-| 04 | Normal weight max | height = 1.625, weight = 65.9 | BMI = 24 | 24 |  |
-| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25 |  |
-| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29 |  |
-| 07 | ObeseI min | height = 1.625, weight = 79.5 | BMI = 30 | 30 |  |
-| 08 | ObeseI max | height = 1.625, weight = 90.9 | BMI = 34 | 34 |  |
-| 09 | ObeseII min | height = 1.524, weight = 81.8 | BMI = 35 | 35 |  |
-| 10 | ObeseII max | height = 1.524, weight = 90.9 | BMI = 39 | 39 |  |
-| 11 | ObeseIII min | height = 1.524, weight = 93.2 | BMI = 40 | 40 |  |
-| 12 | ObeseIII max | height = 1.524, weight = 97.7 | BMI = 42 | 42 |  |
-| 13 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17 |  |
-| 14 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 18 |  |
-| 15 | Normal weight min | height = 5'4", weight = 110 | BMI = 18 | 18 |  |
-| 16 | Normal weight max | height = 5'4", weight = 145 | BMI = 24 | 24 |  |
-| 17 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25 |  |
-| 18 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29 |  |
-| 19 | ObeseI min | height = 5'0", weight = 175 | BMI = 30 | 30 |  |
-| 20 | ObeseI max | height = 5'0", weight = 200 | BMI = 34 | 34 |  |
-| 21 | ObeseII min | height = 5'0", weight = 180 | BMI = 35 | 35 |  |
-| 22 | ObeseII max | height = 5'0", weight = 200 | BMI = 39 | 39 |  |
-| 23 | ObeseIII min | height = 5'0", weight = 205 | BMI = 40 | 40 |  |
-| 24 | ObeseIII max | height = 5'0", weight = 215 | BMI = 42 | 42 |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 | Result as Expected |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 18 | Result as Expected |
+| 03 | Normal weight min | height = 1.625, weight = 50 | BMI = 18 | 18 | Result as Expected |
+| 04 | Normal weight max | height = 1.625, weight = 65.9 | BMI = 24 | 24 | Result as Expected |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25 | Result as Expected |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29 | Result as Expected |
+| 07 | ObeseI min | height = 1.625, weight = 79.5 | BMI = 30 | 30 | Result as Expected |
+| 08 | ObeseI max | height = 1.625, weight = 90.9 | BMI = 34 | 34 | Result as Expected |
+| 09 | ObeseII min | height = 1.524, weight = 81.8 | BMI = 35 | 35 | Result as Expected |
+| 10 | ObeseII max | height = 1.524, weight = 90.9 | BMI = 39 | 39 | Result as Expected |
+| 11 | ObeseIII min | height = 1.524, weight = 93.2 | BMI = 40 | 40 | Result as Expected |
+| 12 | ObeseIII max | height = 1.524, weight = 97.7 | BMI = 42 | 42 | Result as Expected |
+| 13 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17 | Result as Expected |
+| 14 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 18 | Result as Expected |
+| 15 | Normal weight min | height = 5'4", weight = 110 | BMI = 18 | 18 | Result as Expected |
+| 16 | Normal weight max | height = 5'4", weight = 145 | BMI = 24 | 24 | Result as Expected |
+| 17 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25 | Result as Expected |
+| 18 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29 | Result as Expected |
+| 19 | ObeseI min | height = 5'0", weight = 175 | BMI = 30 | 30 | Result as Expected |
+| 20 | ObeseI max | height = 5'0", weight = 200 | BMI = 34 | 34 | Result as Expected |
+| 21 | ObeseII min | height = 5'0", weight = 180 | BMI = 35 | 35 | Result as Expected |
+| 22 | ObeseII max | height = 5'0", weight = 200 | BMI = 39 | 39 | Result as Expected |
+| 23 | ObeseIII min | height = 5'0", weight = 205 | BMI = 40 | 40 | Result as Expected |
+| 24 | ObeseIII max | height = 5'0", weight = 215 | BMI = 42 | 42 | Result as Expected |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
