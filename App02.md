@@ -93,9 +93,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement would be to add an option to go back to the app selection menu.
+2. The application could have the option to cancel or go back a step if a mistake was made.
+3. The application sometimes doesn't round the results properly, resulting in some very long numbers being outputted in some cases.
+4. An improvement would be to use this application as a web or mobile application.
+5. A limitation is that as it is a console application, so it is limited to text inputs and outputs only.
