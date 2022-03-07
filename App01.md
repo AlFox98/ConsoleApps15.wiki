@@ -84,7 +84,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Error message & repeat | Works as Expected |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. An improvement would be to add more units to convert from and to.
 2. The application could have the option to cancel or change the current chosen unit.
 3. The application doesn't round the results, resulting in some very long numbers being outputted in some cases.
