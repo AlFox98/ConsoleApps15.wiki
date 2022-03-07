@@ -55,17 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
+![BMI Calculator](https://github.com/AlFox98/ConsoleApps15/blob/master/ConsoleAppProject/App02/App02_Test.PNG)    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -73,8 +64,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17 |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 18 |  |
+| 03 | Normal weight min | height = 1.625, weight = 50 | BMI = 18 | 18 |  |
+| 04 | Normal weight max | height = 1.625, weight = 65.9 | BMI = 24 | 24 |  |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25 |  |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29 |  |
+| 07 | ObeseI min | height = 1.625, weight = 79.5 | BMI = 30 | 30 |  |
+| 08 | ObeseI max | height = 1.625, weight = 90.9 | BMI = 34 | 34 |  |
+| 09 | ObeseII min | height = 1.524, weight = 81.8 | BMI = 35 | 35 |  |
+| 10 | ObeseII max | height = 1.524, weight = 90.9 | BMI = 39 | 39 |  |
+| 11 | ObeseIII min | height = 1.524, weight = 93.2 | BMI = 40 | 40 |  |
+| 12 | ObeseIII max | height = 1.524, weight = 97.7 | BMI = 42 | 42 |  |
+| 13 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17 |  |
+| 14 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 18 |  |
+| 15 | Normal weight min | height = 5'4", weight = 110 | BMI = 18 | 18 |  |
+| 16 | Normal weight max | height = 5'4", weight = 145 | BMI = 24 | 24 |  |
+| 17 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25 |  |
+| 18 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29 |  |
+| 19 | ObeseI min | height = 5'0", weight = 175 | BMI = 30 | 30 |  |
+| 20 | ObeseI max | height = 5'0", weight = 200 | BMI = 34 | 34 |  |
+| 21 | ObeseII min | height = 5'0", weight = 180 | BMI = 35 | 35 |  |
+| 22 | ObeseII max | height = 5'0", weight = 200 | BMI = 39 | 39 |  |
+| 23 | ObeseIII min | height = 5'0", weight = 205 | BMI = 40 | 40 |  |
+| 24 | ObeseIII max | height = 5'0", weight = 215 | BMI = 42 | 42 |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
