@@ -66,10 +66,6 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -83,14 +79,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat | Error message & repeat | Works as Expected |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Continues to calculate and displays a number | Not working as expected|
+| 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Error message & repeat | Works as Expected |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement would be to add more units to convert from and to.
+2. The application could have the option to cancel or change the current chosen unit.
+3. The application doesn't round the results, resulting in some very long numbers being outputted in some cases.
+4. An improvement would be to use this application as a web or mobile application.
+5. A limitation is that as it is a console application, so it is limited to text inputs and outputs only.
