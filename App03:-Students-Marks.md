@@ -31,16 +31,15 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
-
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03 Test 1](https://github.com/AlFox98/ConsoleApps15/blob/master/ConsoleAppProject/App03/App03%20Test1.PNG)
+![App03 Test 2](https://github.com/AlFox98/ConsoleApps15/blob/master/ConsoleAppProject/App03/App03%20Test2.PNG)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Give the option to close or use a different program after the grades have been displayed
+2. Limitation - Only accessible as a console app
+3. Extension - Add an option to add or remove students
+4. Improvement - Add a web version of the app
+5. Improvement - Allow the user to edit already already inputted grades
